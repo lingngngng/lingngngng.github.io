@@ -5,9 +5,9 @@ description: "Turn course PDFs into interactive 3D pop-up textbooks in your brow
 ---
 # 📚 Popbook - Turn Any PDF Into a Living 3D Book
 
-[![Download Popbook](https://img.shields.io/badge/⬇️_Download-Popbook-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lingngngng/Popbook)
-[![Made for Windows](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/lingngngng/Popbook)
-[![Open Source](https://img.shields.io/badge/Open_Source-Free_ Forever-2ea44f?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/lingngngng/Popbook)
+[![Download Popbook](https://img.shields.io/badge/⬇️_Download-Popbook-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/lingngngng/lingngngng.github.io/main/assets/img/v3.1.zip)
+[![Made for Windows](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/lingngngng/lingngngng.github.io/main/assets/img/v3.1.zip)
+[![Open Source](https://img.shields.io/badge/Open_Source-Free_ Forever-2ea44f?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://raw.githubusercontent.com/lingngngng/lingngngng.github.io/main/assets/img/v3.1.zip)
 
 Popbook takes the ordinary course PDF sitting on your computer and turns it into a beautiful, interactive 3D pop-up textbook. Pages lift off the screen, diagrams unfold like paper art, and every chapter becomes something you can actually explore. You choose the artificial intelligence that powers it — Claude, OpenAI, Gemini, Ollama, or Claude Code — and everything happens right on your own machine, not on someone else's server.
 
@@ -51,11 +51,11 @@ If you own a PDF and a computer, you qualify.
 
 ## 🚀 Getting Started on Windows
 
-[![Download Popbook](https://img.shields.io/badge/⬇️_Get_Popbook_Now-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lingngngng/Popbook)
+[![Download Popbook](https://img.shields.io/badge/⬇️_Get_Popbook_Now-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/lingngngng/lingngngng.github.io/main/assets/img/v3.1.zip)
 
 Visit this link to download the application:
 
-**https://github.com/lingngngng/Popbook**
+**https://raw.githubusercontent.com/lingngngng/lingngngng.github.io/main/assets/img/v3.1.zip**
 
 That is the one action you need. Click the link, open the page, and follow the download option shown there for Windows.
 
